@@ -1,0 +1,261 @@
+ body { 
+  font-family: 'Segoe UI', Arial, sans-serif; 
+  background: #f0f7ff; 
+  margin: 0; 
+  padding: 20px;
+}
+h1 { 
+  text-align: center; 
+  color: #1e40af; /* Dark blue */
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+#word-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #3b82f6; /* Medium blue */
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+#word-input:focus {
+  border-color: #1e40af;
+}
+button {
+  padding: 12px 20px;
+  background: #2563eb; /* Blue button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+button:hover {
+  background: #1d4ed8;
+}
+.container {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+#result-container {
+  flex: 2;
+  min-width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.1);
+  border-left: 4px solid #3b82f6;
+}
+#history-container {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.1);
+  border-left: 4px solid #3b82f6;
+}
+#history-container h3, #result-container h2 {
+  color: #1e40af;
+  margin-top: 0;
+}
+#history-list {
+  list-style: none;
+  padding: 0;
+}
+#history-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #dbeafe;
+}
+
+#favorite-list {
+  list-style: none;
+  padding: 0;
+}
+
+#favorite-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #dbeafe;
+}
+
+.action-btn {
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+.audio-btn {
+  background: #16a34a;
+}
+
+.audio-btn:hover {
+  background: #15803d;
+}
+
+.remove-btn {
+  background: #dc2626;
+}
+
+.remove-btn:hover {
+  background: #b91c1c;
+}
+   THEME TOGGLE BUTTO */
+
+#theme-toggle {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#theme-toggle:hover {
+  background: #1d4ed8;
+}
+
+
+   DARK MODE */
+
+body.dark-mode {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+/* Heading */
+body.dark-mode h1 {
+  color: #60a5fa;
+}
+
+/* Search Input */
+body.dark-mode #word-input {
+  background: #1e293b;
+  color: white;
+  border: 2px solid #60a5fa;
+}
+
+body.dark-mode #word-input::placeholder {
+  color: #cbd5e1;
+}
+
+/* Result & History Cards */
+body.dark-mode #result-container,
+body.dark-mode #history-container {
+  background: #1e293b;
+  color: white;
+  border-left: 4px solid #60a5fa;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Titles */
+body.dark-mode #history-container h3,
+body.dark-mode #result-container h2 {
+  color: #93c5fd;
+}
+
+/* Lists */
+body.dark-mode #history-list li,
+body.dark-mode #favorite-list li {
+  border-bottom: 1px solid #475569;
+}
+
+/* Default Buttons */
+body.dark-mode button {
+  background: #2563eb;
+}
+
+body.dark-mode button:hover {
+  background: #1d4ed8;
+}
+
+/* Audio Button */
+body.dark-mode .audio-btn {
+  background: #16a34a;
+}
+
+body.dark-mode .audio-btn:hover {
+  background: #15803d;
+}
+
+/* Remove Button */
+body.dark-mode .remove-btn {
+  background: #dc2626;
+}
+
+body.dark-mode .remove-btn:hover {
+  background: #b91c1c;
+}
+
+/* ===== Theme Toggle ===== */
+
+body {
+    background: #f5f7fb;
+    color: #222;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme {
+    background: #121212;
+    color: #ffffff;
+}
+
+.theme-btn {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    opacity: 0.9;
+}
+
+body.dark-theme .theme-btn {
+    background: #ffd54f;
+    color: black;
+}
+
+#result-container,
+#history-container {
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme #result-container,
+body.dark-theme #history-container {
+    background: #1f1f1f;
+    color: white;
+}
+
+input {
+    transition: 0.3s;
+}
+
+body.dark-theme input {
+    background: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark-theme button:not(.theme-btn) {
+    background: #4cafef;
+    color: white;
+}
